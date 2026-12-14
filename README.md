@@ -25,14 +25,6 @@ assessment to circular textile policy modelling.
 | 06_explainability | Mechanism-based explanations and traceability |
 | 07_validation | Numerical verification and formula provenance |
 
-## Computational Models
-
-| Model | Notebook |
-|---|---|
-| UK Reference Model | [View Notebook](02_models/UK_reference_model.ipynb) |
-| UK Intervention Scenarios | [View Notebook](02_models/UK_intervention_model.ipynb) |
-| EU Stock–Flow Model | [View Notebook](02_models/EU_stock_flow_model.ipynb) |
-
 ## Software Environment
 
 - Python
