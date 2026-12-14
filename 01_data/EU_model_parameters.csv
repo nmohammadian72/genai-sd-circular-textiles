@@ -1,0 +1,13 @@
+parameter,symbol,value,unit,provenance,source_key_or_basis
+Online clothing return rate,r,0.2,fraction,reported estimate,EEA_Unsold_2024
+Size-advice response,a,0.1,fraction,reported effect on size-related returns,EEA_Unsold_2024
+Conventional routing share,q_0,0.56,fraction,reported eventual outcome adapted to monthly routing,roichman2024returns
+Improved routing share,q_G,0.78,fraction,reported eventual outcome adapted to monthly routing,roichman2024returns
+Size-related fraction,f,0.5,fraction,illustrative assumption,manuscript scenario
+Monthly online transactions,N,10000,garments/month,illustrative assumption,manuscript scenario
+Direct unsold surplus,B,580,garments/month,illustrative assumption,manuscript scenario
+Reuse-oriented handling capacity,K,900,garments/month,illustrative assumption,manuscript scenario
+Initial unresolved inventory,S_0,5000,garments,illustrative assumption,manuscript scenario
+Reference destruction factor,theta_0,0.4,fraction,comparator assumption,manuscript scenario
+Eligible destruction-flow factor,theta_P,0.05,fraction,"illustrative scenario assumption, not a legal quota",manuscript scenario
+Simulation horizon,T,12,months,scenario setting,manuscript scenario

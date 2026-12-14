@@ -1,0 +1,9 @@
+manuscript_equation_label,formulation,preliminary_classification,source_or_basis,review_status
+eq:general-sd-stock,stock balance,standard,SD stock conservation,pending source and implementation audit
+eq:general-cagr,compound annual growth,standard,compound growth identity,pending audit
+eq:uk-resale-interpolation,linear interpolation of footprint coefficients,standard numerical method with study-specific application,wrapValuing2017 Table 8,pending audit
+eq:uk-durability-demand,replacement demand for two lifetime groups,adapted steady-state relationship,little1961; lifetime assumptions,pending audit
+eq:uk-virgin-demand,virgin-fibre demand proxy,study-specific proxy,material composition identity and assumptions,pending audit
+eq:eu-redistributed,monthly effective routing,study-specific adaptation,roichman2024returns,pending audit
+eq:eu-destruction,capacity-constrained eligible destruction flow,study-specific formulation,model assumptions,pending audit
+eq:eu-capacity-threshold,inventory stability threshold,derived from standard stock balance,conditional model flow assumptions,pending audit

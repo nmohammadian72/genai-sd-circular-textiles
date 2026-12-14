@@ -1,0 +1,16 @@
+parameter,symbol,value,unit,provenance,source_key_or_basis
+Additional resale adoption,s_R,0.1,fraction,scenario assumption,manuscript scenario
+Resale displacement rate,d_R,0.646,fraction,reported coefficient,wrapDisplacement2025
+Lower replacement share,x_low,0.05,fraction,reported scenario,wrapValuing2017 Table 8 p.41
+Upper replacement share,x_high,0.1,fraction,reported scenario,wrapValuing2017 Table 8 p.41
+Carbon response at lower share,rho_C_low,0.01,fraction,reported coefficient,wrapValuing2017 Table 8 p.41
+Carbon response at upper share,rho_C_high,0.03,fraction,reported coefficient,wrapValuing2017 Table 8 p.41
+Water response at lower share,rho_W_low,0.02,fraction,reported coefficient,wrapValuing2017 Table 8 p.41
+Water response at upper share,rho_W_high,0.04,fraction,reported coefficient,wrapValuing2017 Table 8 p.41
+Garments with extended lifetime,p_D,0.5,fraction,literature-informed scenario,wrapValuing2017
+Reference garment lifetime,L_0,3.3,years,literature-informed parameter,wrapValuing2017
+Additional active lifetime,Delta_L,0.75,years,literature-informed scenario,wrapValuing2017
+Durability carbon response,rho_D_C,0.08,fraction,reported coefficient,wrapValuing2017 Table 10 p.47
+Durability water response,rho_D_W,0.1,fraction,reported coefficient,wrapValuing2017 Table 10 p.47
+Reference recycled-fibre share,r_0,0.16,fraction,reported 2024 share held constant in reference,wrapPactProgress2025
+Intervention recycled-fibre share,r_F,0.3,fraction,scenario assumption,manuscript scenario

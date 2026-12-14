@@ -1,0 +1,5 @@
+scenario,returns_per_month,redistributed_per_month,unresolved_inflow_per_month,handling_per_month,destruction_per_month,unresolved_stock_after_12_months
+reference,2000,1120,1460,900,584,4712
+size_advice,1900,1064,1416,900,566.4,4395.2
+improved_routing,2000,1560,1020,900,408,1544
+illustrative_ESPR,2000,1120,1460,900,73,10844

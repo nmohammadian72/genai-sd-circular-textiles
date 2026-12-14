@@ -1,0 +1,10 @@
+case,mechanism,evidence_or_assumption,manuscript_equation_label,reported_result,interpretation
+UK,resale displacement,adoption 0.10; displacement 0.646,eq:uk-resale-demand,6.46% reduction in new purchases,purchase displacement
+UK,resale footprint response,WRAP Table 8 interpolation,eq:uk-resale-interpolation,1.58% carbon; 2.58% water reductions,separate footprint coefficients
+UK,durability,50% garments with 0.75 year lifetime extension,eq:uk-durability-demand,9.26% replacement-demand reduction,steady-state replacement benchmark
+UK,durability footprints,WRAP response factors,eq:uk-durability-response,8% carbon; 10% water reductions,historical response transferred to 2030 reference
+UK,recycled fibres,reference 0.16; scenario 0.30,eq:uk-fibre-reduction,16.67% reduction in virgin-fibre demand proxy,material composition at equal volume
+EU,return prevention,size advice 0.10; size-related fraction 0.50,eq:eu-returns,5% reduction in total returns,acts on size-related returns
+EU,improved redistribution,routing share 0.56 to 0.78,eq:eu-redistributed,1560 garments reach another consumer monthly,reduces unresolved inflow
+EU,restricted destruction,illustrative factor 0.05; handling capacity 900,eq:eu-stock,10844 garments unresolved after 12 months,monthly accumulation of 487
+EU,inventory stability,inflow 1460; eligible destruction bound 73,eq:eu-capacity-threshold,1387 garments/month,conditional minimum handling capacity to prevent further accumulation

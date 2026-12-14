@@ -1,0 +1,3 @@
+year,market_volume_index,carbon_footprint_index,water_footprint_index,baseline_year,source_key,provenance
+2019,100,100,100,2019,wrapPactProgress2025,normalised baseline
+2024,117,110,107,2019,wrapPactProgress2025,indices from reported changes relative to 2019
