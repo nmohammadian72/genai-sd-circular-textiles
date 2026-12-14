@@ -1,23 +1,73 @@
-# Numerical Verification and Formula Provenance
 
-This directory contains an independent numerical check of the exported simulation tables and a working formula-provenance register for the manuscript version dated 9 December 2026.
+# Human-Supervised Generative AI for System Dynamics Modelling
 
-## Files
+## Overview
 
-- `verify_results.py`: standard-library Python script that recalculates the five exported CSV tables from the repository inputs and checks them against the manuscript's reference results. It checks UK growth and intensity identities, intervention calculations and missing footprint values, all 48 EU monthly stock-flow records, capacity constraints, and the conditional stability threshold.
-- `verification_report.txt`: captured output from executing the script on the prepared repository inputs and outputs.
-- `formula_provenance.csv`: preliminary classification of all 30 labelled equations in the reviewed manuscript, plus the mechanism-based explanation framework. Each row specifies the basis and the outstanding scientific review.
+This repository provides supplementary research materials
+for the application of Generative Artificial Intelligence
+(GenAI), System Dynamics (SD), Explainable Artificial
+Intelligence (XAI), and Human-in-the-Loop (HITL)
+assessment to circular textile policy modelling.
 
-## Run the checks
+## Case Studies
 
-From the repository root, using Python 3:
+- UK Textiles Pact
+- EU Unsold Textiles Policy
 
-```bash
-python 07_validation/verify_results.py
-```
+## Repository Structure
 
-The script uses the CSV files in `01_data` and `04_simulation_results`. It requires no additional Python libraries. To verify the notebooks themselves, execute the three notebooks in `02_models` and compare their newly exported CSV files with those in `04_simulation_results`.
+| Directory | Description |
+|---|---|
+| 01_data | Input data, parameters and evidence sources |
+| 02_models | Computational models and Jupyter notebooks |
+| 04_simulation_results | Quantitative results and figures |
+| 05_human_AI_workflow | Model development and reconfiguration |
+| 06_explainability | Mechanism-based explanations and traceability |
+| 07_validation | Numerical verification and formula provenance |
 
-## Interpretation and limitations
+## Computational Models
 
-Passing these checks demonstrates numerical consistency with the specified equations, input files and reference outputs. It does not independently establish empirical validity, legal applicability, or correctness of the underlying evidence. The capacity threshold is conditional on the specified inflow and eligible destruction bound. The source keys in the provenance register are manuscript citation keys, not independently verified bibliographic records. A formula-by-formula author review of original sources, assumptions, units and model boundaries is required before release. Update this register against the final manuscript, including any unlabelled equations and later revisions.
+| Model | Notebook |
+|---|---|
+| UK Reference Model | [View Notebook](02_models/UK_reference_model.ipynb) |
+| UK Intervention Scenarios | [View Notebook](02_models/UK_intervention_model.ipynb) |
+| EU Stock–Flow Model | [View Notebook](02_models/EU_stock_flow_model.ipynb) |
+
+## Software Environment
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook / Google Colab
+
+The required Python dependencies are specified in
+requirements.txt.
+## Computational Models
+
+The following Jupyter notebooks provide the computational
+implementation of the proposed policy models.
+
+| Model | Notebook |
+|---|---|
+| UK Textiles Pact – Reference Model | [View Notebook](02_models/UK_reference_model.ipynb) |
+| UK Textiles Pact – Intervention Scenarios | [View Notebook](02_models/UK_intervention_model.ipynb) |
+| EU Unsold Textiles – Stock–Flow Model | [View Notebook](02_models/EU_stock_flow_model.ipynb) |
+
+Each notebook contains mathematical formulations,
+parameter definitions, computational implementations,
+simulation results, and numerical verification checks.
+
+The notebooks can also be downloaded and executed
+using Jupyter Notebook or Google Colab.
+## Research Reproducibility
+
+The repository establishes traceability between policy
+evidence, model parameters, mathematical formulations,
+simulation outcomes, human-guided model revisions,
+and mechanism-based explanations.
+
+## Repository Status
+
+Under development as supplementary research material
+for the associated manuscript.
