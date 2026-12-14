@@ -1,0 +1,6 @@
+Python 3.13.5
+PASS: UK reference trajectory and intensity identities
+PASS: UK interventions, denominators and missing footprint values
+PASS: EU monthly stock conservation, scenario results and bounds
+PASS: conditional capacity threshold and boundary cases
+All 1020 numerical assertions passed.
