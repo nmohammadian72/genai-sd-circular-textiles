@@ -1,120 +1,27 @@
+# Historical Computational Notebooks
 
-# Human-Supervised Generative AI for System Dynamics Modelling
+**Status: superseded research-stage implementations.** These notebooks are retained for methodological traceability; use the manuscript-aligned notebooks in [`02_models`](../../02_models/) to reproduce the final numerical findings.
 
-### Applications to Circular Textile Policy Assessment
+## Archive contents
 
-## Overview
+| File | Scope | Status |
+|---|---|---|
+| `Pact_agg.ipynb` | Earlier UK Textiles Pact aggregate projection and intervention comparison | Superseded |
+| `EU_unsold_agg.ipynb` | Earlier EU aggregate screening, footprint proxies and intervention benchmarks | Superseded |
 
-This repository supports a research study on the integration of
-Generative Artificial Intelligence (GenAI), System Dynamics (SD),
-Explainable Artificial Intelligence (XAI), and Human-in-the-Loop
-(HITL) assessment for traceable policy modelling and decision support.
+The archived notebooks are exact copies of the files supplied by the researcher on 14 December 2026, including existing cell outputs. This date identifies receipt of the files, not their original creation or execution dates. The archive documents an earlier computational representation; it does not by itself establish the authorship of individual AI-generated passages or constitute a verbatim prompt/feedback transcript.
 
-The proposed framework connects policy evidence, mathematical
-model development, computational simulation, human-guided model
-reconfiguration, and mechanism-based explanation.
+## Relationship to the revised models
 
-Two circular textile policy applications are investigated:
+The UK archive uses changes relative to 2024 and earlier intervention settings. The manuscript-aligned implementation uses a 2019-normalised reference and revised intervention coefficients. The EU archive uses aggregate screening proxies and benchmarks; the manuscript-aligned implementation separates return prevention, redistribution, handling and destruction within a monthly stock–flow balance. See [EU revision record](../EU_revision_record.md) and [revised EU model documentation](../revised_EU_model/README.md).
 
-- UK Textiles Pact
-- EU Policy on the Destruction of Unsold Textiles
+## File integrity
 
-## Research Objectives
+SHA-256 checksums of the supplied notebook files:
 
-- Translate policy evidence into quantitative model representations.
-- Develop traceable simulation models using GenAI and SD.
-- Integrate human assessment into model development and validation.
-- Identify and address inconsistencies in AI-generated models.
-- Explain simulation outcomes through their underlying mechanisms.
-- Translate quantitative findings into policy and operational insights.
+```text
+d90678d59337b2d5bc3ae368fe50fac7d39114511ce9b825d960fc2dfc7258b2  Pact_agg.ipynb
+9fe6d661ff86c6fb8ca229e6c14a9c5d539593daca5fb411c0e2bd9f852c3b11  EU_unsold_agg.ipynb
+```
 
-## Methodological Framework
-
-The proposed framework integrates the following components:
-
-| Component | Role |
-|---|---|
-| Generative AI | Evidence interpretation and model development |
-| System Dynamics | Mathematical representation of system behaviour |
-| Human-in-the-Loop | Model assessment, feedback and reconfiguration |
-| Computational Simulation | Quantitative scenario analysis |
-| Explainable AI | Mechanism-based explanation and traceability |
-| Decision Support | Translation of results into actionable insights |
-
-## Case Studies
-
-### Case Study 1: UK Textiles Pact
-
-The UK application investigates the relationships between textile
-market growth, environmental intensity, material composition,
-and circularity interventions.
-
-The analysis includes:
-
-- Current-trend reference projections
-- Carbon and water footprint assessment
-- Resale and purchase displacement
-- Product durability and repair
-- Recycled-fibre substitution
-- Virgin-fibre demand assessment
-
-### Case Study 2: EU Unsold Textiles
-
-The EU application investigates retailer-level inventory dynamics
-and the operational implications of destruction restrictions.
-
-The analysis includes:
-
-- Return prevention
-- Effective product redistribution
-- Unresolved inventory accumulation
-- Reuse-oriented handling capacity
-- Restricted destruction flows
-- Inventory stability and capacity thresholds
-
-The case also documents the human-guided reconfiguration
-of an inconsistent preliminary AI-generated model.
-
-## Repository Structure
-
-| Directory | Description |
-|---|---|
-| 01_data | Input data, parameters and evidence sources |
-| 02_models | Computational models and Jupyter notebooks |
-| 03_model_diagrams | System Dynamics model representations |
-| 04_simulation_results | Scenario outputs and figures |
-| 05_human_AI_workflow | Model development, feedback and revisions |
-| 06_explainability | Evidence-to-result explanations |
-| 07_validation | Formula provenance and consistency checks |
-
-## Research Transparency and Reproducibility
-
-The repository is organised to establish traceability between:
-
-Policy Evidence → Model Parameters → Mathematical Equations
-→ Simulation Results → Mechanism-Based Explanations
-→ Decision Support
-
-Model assumptions, parameter definitions, computational
-implementations, and human-guided revisions are documented
-as part of the research workflow.
-
-## Software Environment
-
-The computational models are developed using Python and
-Jupyter notebooks, with Google Colab as an execution environment.
-
-Principal Python libraries:
-
-- NumPy
-- Pandas
-- Matplotlib
-
-## Repository Status
-
-Under development as supplementary research material.
-
-The final research release will accompany the associated
-manuscript, subject to the applicable journal review and
-data-sharing requirements.
-
+This README is retrospective documentation prepared during repository organisation. Original prompt and human-feedback records should be added separately when available and approved for sharing.
