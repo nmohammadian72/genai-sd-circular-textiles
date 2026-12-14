@@ -1,6 +1,6 @@
 # Historical Computational Notebooks
 
-**Status: superseded research-stage implementations.** These notebooks are retained for methodological traceability; use the manuscript-aligned notebooks in [`02_models`](../../02_models/) to reproduce the final numerical findings.
+**Status: superseded research-stage implementations.** These notebooks are retained for methodological traceability; use the manuscript-aligned notebooks in [`02_models`](../02_models/) to reproduce the final numerical findings.
 
 ## Archive contents
 
@@ -13,7 +13,7 @@ The archived notebooks are exact copies of the files supplied by the researcher 
 
 ## Relationship to the revised models
 
-The UK archive uses changes relative to 2024 and earlier intervention settings. The manuscript-aligned implementation uses a 2019-normalised reference and revised intervention coefficients. The EU archive uses aggregate screening proxies and benchmarks; the manuscript-aligned implementation separates return prevention, redistribution, handling and destruction within a monthly stock–flow balance. See [EU revision record](../EU_revision_record.md) and [revised EU model documentation](../revised_EU_model/README.md).
+The UK archive uses changes relative to 2024 and earlier intervention settings. The manuscript-aligned implementation uses a 2019-normalised reference and revised intervention coefficients. The EU archive uses aggregate screening proxies and benchmarks; the manuscript-aligned implementation separates return prevention, redistribution, handling and destruction within a monthly stock–flow balance. See [EU revision record](EU_revision_record.md) and [revised EU model documentation](revised_EU_model/README.md).
 
 ## File integrity
 
